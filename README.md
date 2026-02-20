@@ -41,9 +41,9 @@ Notación:
 - PID (Process ID). Identificador del proceso.
 - AT (Arrival Time). Tiempo de llegada del proceso.
 - BT (Burst Time). Tiempo de ejecución requerido por el proceso.
-- Completion Time (CT). Tiempo en el que el proceso finaliza su ejecución.
-- Turn Around Time (TAT). Tiempo total transcurrido desde que el proceso llega hasta que termina.
-- Waiting Time (WT). Tiempo de espera del proceso.
+- CT (Completion Time). Tiempo en el que el proceso finaliza su ejecución.
+- TAT (Turn Around Time). Tiempo total transcurrido desde que el proceso llega hasta que termina.
+- WT (Waiting Time). Tiempo de espera del proceso.
 
 ---
 
