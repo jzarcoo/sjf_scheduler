@@ -159,7 +159,7 @@ static ssize_t scheduler_write(struct file *file,
   }
   /* Copy data from user space to kernel space */
   if (copy_from_user(buffer, usr_buffer, count)){
-    printk(KERN_ERROR "%s: Failed to copy data from user space.\n", PROC_NAME);
+    printk(KERN_ERR "%s: Failed to copy data from user space.\n", PROC_NAME);
 	return -EFAULT;
   }
   /* Parse the input from the user */
